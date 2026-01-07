@@ -2,19 +2,26 @@
 
 Ce guide documente l'architecture actuelle du projet et les étapes nécessaires à sa finalisation.
 
-## 1. Organisation du programme
-Le projet est structuré comme suit :
-* **`caporalCli.js`** : Point d'entrée principal utilisant le framework Caporal.js pour l'interface CLI.
-* **`Question.js`** : Modèle de données simplifié représentant une question (ID, titre, type, énoncé, réponses).
-* **`src/services/`** : Contient la logique métier (sélection, simulation, génération VCard).
-* **`spec/`** : Tests unitaires réalisés avec **Jasmine**.
+## Organisation du programme
+Le programme s'articule autour d'un **CLI Node.js** qui orchestre les commandes et d'une **couche métier modulaire**.
 
-## 2. État actuel et Limitations
-> **Note critique :** Suite à des difficultés techniques, le parseur automatique de fichiers GIFT n'est pas encore pleinement intégré. Actuellement, le système utilise des données de test simulées (`fakeParse`) pour démontrer les fonctionnalités de recherche et d'affichage.
+### Structure des fichiers
+* **`caporalCli.js`** : Point d'entrée utilisant le framework Caporal.js.
+* **`GIFTParser.js`** : Module d'analyse syntaxique des fichiers GIFT.
+* **`GiftGenerator.js`** : Service de génération des fichiers d'examen.
+* **`selectionner.js`** : Logique de sélection avec validations réglementaires (15-20 questions).
+* **`SimulateExam.js`** : Moteur de simulation interactive.
+* **`Question.js`** : Modèle de données de l'objet Question.
+* **`spec/`** : Suite de tests unitaires avec **Jasmine**.
+* **`SujetB_data/`** : Répertoire de stockage des questions de la banque nationale.
 
-## 3. Pistes d'évolution à moyen terme
-Pour rendre l'outil totalement opérationnel, les axes de développement suivants sont prioritaires :
-1.  **Réparation du Parser GIFT :** Implémentation de la grammaire ABNF pour supporter tous les types de questions (notamment les "mots manquants").
-2.  **Persistance des données :** Implémenter une véritable base de données ou un système d'indexation robuste pour remplacer les données "fake".
-3.  **Comparaison de profils :** Finaliser l'outil de comparaison statistique entre un examen et la moyenne nationale.
-4.  **Exportation :** Ajouter des formats d'export comme le PDF pour les versions papier des examens.
+## Pistes d'évolution à moyen terme
+
+### 1. Fiabilisation du Parsing (Priorité Haute)
+* **Transition vers un Parser Réel** : Remplacer l'implémentation actuelle basée sur `fakeParser` par un moteur d'analyse syntaxique complet. 
+* **Support de la grammaire GIFT** : Étendre le support de la grammaire ABNF pour traiter l'intégralité des types de questions (notamment les formats complexes comme les "mots manquants" ou les appariements).
+* **Gestion des erreurs** : Implémenter des messages d'erreur cohérents et localisés pour guider l'utilisateur en cas de fichier GIFT mal formé.
+
+### 2. Performance et Fiabilité
+* **Parsing robuste** : Étendre le support des types GIFT et fiabiliser les messages d'erreur lors de l'analyse syntaxique.
+* **Persistance** : Ajouter une couche d'indexation pour accélérer les recherches sur de gros volumes de données.
