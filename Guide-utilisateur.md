@@ -23,4 +23,4 @@ L'outil s'utilise via des commandes simples dans votre terminal :
 ## 3. Création d'un examen
 Le logiciel permet de sélectionner entre 15 et 20 questions pour générer un fichier GIFT conforme aux normes du SRYEM.
 * L'outil vérifie automatiquement que vous ne sélectionnez pas de doublons.
-* Si le quota de 15-20 questions n'est pas respecté, la génération est bloquée pour garantir la conformité[cite: 50].
+* Si le quota de 15-20 questions n'est pas respecté, la génération est bloquée pour garantir la conformité.
