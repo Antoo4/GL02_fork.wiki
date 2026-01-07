@@ -1,4 +1,4 @@
 ### Navigation
-* [[Guide de démarrage utilisateur]]
-* [[Guide de maintenance (Développeurs)]]
-* [[Plan de Tests et Résultats]]
+* [Guide utilisateur]
+* [Guide développeurs]
+* [Plan de tests]
