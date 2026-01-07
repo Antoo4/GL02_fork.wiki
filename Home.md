@@ -1,4 +1,5 @@
-Bienvenu dans la page d'accueil de notre Wiki du fork Github du groupe des JAVAHOLICS réalisé par le groupe des Tésséçink.
-Vous y trouverez ici nos plans de tests et leurs résultats, les guides utilisateurs & développeurs.
+Bienvenue sur la page d'accueil du Wiki de notre fork GitHub. Ce projet, initialement développé par le groupe des JAVAHOLICS, a été repris, testé et corrigé par le groupe des Tésséçink.
 
-Ce guide utilisateur partira du principe que le projet etait fonctionnel et conforme au cahiers des charges fournis.
+Vous trouverez ici nos plans de tests et leurs résultats, ainsi que les guides utilisateurs et développeurs.
+
+Ce guide utilisateur part du principe que le projet est fonctionnel et conforme au cahier des charges fourni.
