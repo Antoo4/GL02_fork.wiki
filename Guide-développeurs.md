@@ -18,7 +18,7 @@ Le programme s'articule autour d'un **CLI Node.js** qui orchestre les commandes 
 ## Pistes d'évolution à moyen terme
 
 ### 1. Fiabilisation du Parsing (Priorité Haute)
-* **Transition vers un Parser Réel** : Remplacer l'implémentation actuelle basée sur `fakeParser` par un moteur d'analyse syntaxique complet. 
+* **Transition vers un Parser Réel** : Remplacer l'implémentation actuelle basée sur `fakeParser` par un moteur d'analyse syntaxique complet pour les fonctions qui l'utilisent encore.
 * **Support de la grammaire GIFT** : Étendre le support de la grammaire ABNF pour traiter l'intégralité des types de questions (notamment les formats complexes comme les "mots manquants" ou les appariements).
 * **Gestion des erreurs** : Implémenter des messages d'erreur cohérents et localisés pour guider l'utilisateur en cas de fichier GIFT mal formé.
 
